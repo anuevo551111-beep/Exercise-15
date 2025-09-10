@@ -1,0 +1,53 @@
+.pricing-container{
+    display:flex;
+    height: 700px;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.pricing-plan{
+    background-color: lightgoldenrodyellow;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    min-width: 300px;
+    min-height: 300px;
+}
+
+.plan-title{
+    margin: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.plan-price{
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.plan-button{
+    height: 30px;
+    width: 80px;
+    color: white;
+    font-weight: bold;
+    background-color: lightsalmon;
+    border-radius: 10px;
+    border: none;
+}
+
+ul{
+    padding: 5px;
+    list-style-type: none;
+}
+
+li{
+    padding: 5px;
+}
+
+@media (max-width:1250px){
+    .pricing-container{
+        flex-direction: column;
+        margin: 30px;
+    }
+}
